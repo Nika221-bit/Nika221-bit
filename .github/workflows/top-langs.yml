@@ -17,7 +17,8 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=Nika221-bit&langs_count=6&hide=rich%20text%20format          path: profile/top-langs.svg
+          options: username=Nika221-bit&langs_count=6&hide=rich%20text%20format&size_weight=0.5&count_weight=0.5
+          path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit card
