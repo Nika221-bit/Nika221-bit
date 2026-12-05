@@ -1,3 +1,3 @@
 ##
 
-![Most Used Languages](./profile/top-langs.svg)
+[![Nika's GitHub stats](https://github-readme-stats.vercel.app/api?username=Nika221-bit&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
